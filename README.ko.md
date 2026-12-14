@@ -7,32 +7,6 @@
 15개, 모두 615개)으로 시작 정책만 만들고, 나머지는 강화학습으로 배워요. RoboTalk의 기호 판정기가 에피소드 전체에 점수를 주고, 같은 시작 상태에서 돌린 다른
 7편과 비교해요. 90 update 뒤 정책은 Panda + GR1 팀의 heldout 200편 중 66.8 %를 거절 없이 끝내요. sft15는 45.5 %예요. 학습에는 Panda 두 대만 썼어요. 이 저장소에는 시연 선택, SFT, RL, 평가 두 가지(L0, 로봇 몸마다 팔이 닿는지 검사하는 L1-v5), 데모 영상 코드가 있어요.
 
-## 데모
-
-**Clip 1: 같은 장면, 세 팀**
-
-<!-- DEMO CLIP 1: rl, L0, AA / AB / AC (readme_rl_team_composition_L0.mp4) -->
-
-rl, L0, AA·AB·AC 세 팀이 같은 장면(cluster_items_for_clearing)을 풀어요. 세 팀 모두 거절 없이 목표를 달성해요.
-
-**Clip 2: 같은 장면, SFT-150과 rl**
-
-<!-- DEMO CLIP 2: SFT-150 vs rl, L1-v5 AB (readme_L1-v5_SFT-150_vs_rl.mp4) -->
-
-SFT-150 다음 rl, L1-v5, AB 팀(meat_skewer_assembly): SFT-150은 GR1의 닿지 않는 집기가 거절된 뒤 실패하고, rl은 strict 성공해요. rl만 성공한 에피소드이고, 고른 예시라 평균 성능을 대표하지 않아요.
-
-**Clip 3: 거절 뒤 이어 가는 rl**
-
-<!-- DEMO CLIP 3: rl, L1-v5 AB (readme_rl_L1-v5_recovery.mp4) -->
-
-rl, L1-v5, AB 팀(cluster_items_for_clearing): Panda의 집기가 도달 검사로 거절되고 GR1이 대신 옮겨요. 목표는 달성했지만 거절이 한 번 있어 strict는 아니에요.
-
-더 많은 영상: [GitHub Release v1.0](https://github.com/sojeongrhee/RoboTalk-RLVR/releases/tag/v1.0)
-- `demos_rl.zip`: rl 영상과 rl 대 SFT-150 비교 영상
-- `demos_baselines.zip`: SFT-150과 sft15 영상
-
-영상은 평가에 기록된 행동을 모델 없이 시뮬레이터에서 다시 실행해 만들었어요.
-
 ## 결과
 
 strict 성공률 / goal 달성률(%)이에요. strict 성공은 거절된 호출 없이 목표를 달성했다는 뜻이에요. 평가 에피소드는 모두 학습에 없는 작업 10개에서 나왔어요. 팀 표기: A = Panda,
