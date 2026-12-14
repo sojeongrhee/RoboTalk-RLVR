@@ -1,0 +1,36 @@
+# sft15: RoboTalk's trainer (robotalk/training/main.py) with the arguments of its configs/experiments.yaml.
+# Difference: 2 processes x 8 x 4 accumulation steps instead of 4 x 8 x 2 (the same 64 examples per step).
+base: Qwen/Qwen3-VL-8B-Instruct
+base_revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+processes: 2                 # GPUs
+port: 29541
+args:
+  image-resolution: 512
+  validation-trajectories-per-task: 0
+  validation-trajectory-fraction: 0
+  validation-split-seed: 42
+  per-device-batch-size: 8
+  grad-accum: 4
+  train-sampling-strategy: random
+  learning-rate: 1.0e-4
+  weight-decay: 0.01
+  lr-scheduler-type: cosine
+  warmup-ratio: 0.03
+  max-length: 8192
+  max-images-per-sample: 4
+  num-workers: 8
+  lora-r: 16
+  lora-alpha: 32
+  lora-dropout: 0.05
+  num-epochs: 1
+  checkpoints-per-epoch: 0
+  save-steps: 20
+  save-total-limit: 100
+  logging-steps: 1
+  seed: 42
+  bf16: true
+  gradient-checkpointing: true
+  attn-implementation: flash_attention_2
+  supervise-last-assistant-turn-only: true
+  no-ddp-find-unused-parameters: true
+  wandb-mode: disabled

@@ -1,0 +1,12 @@
+# L0: the robots of the team in RoboTalk's simulator, no added rule. Decoding and server settings are read from RoboTalk's
+# configs/experiments.yaml (evaluation.vllm, profile instruct): greedy, at most 256 tokens, vLLM 0.27.1.
+level: L0
+workers: 16                 # simulator processes
+kv_cache_gib: 5
+port: 18640
+episode_timeout: 3600
+attempts: 2                 # an episode that fails outside the policy is run once more
+base: Qwen/Qwen3-VL-8B-Instruct
+base_revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+harness_argv: [--communication-mode, full, --success-criterion, fsm, --uniform-durations, --map-renderer, raster, --map-dpi, '60',
+               --gl-backend, egl, --no-record-firsts]

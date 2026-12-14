@@ -1,0 +1,56 @@
+# Reinforcement learning with verifier rewards: 90 updates from the sft15 adapter.
+run_id: rl-sft15-s0                # also part of the seed of every sampled answer
+seed: 0
+conditions: data/rl_conditions.json
+model:
+  base: Qwen/Qwen3-VL-8B-Instruct
+  base_revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+  attn_implementation: flash_attention_2
+  image_pixels: 262144
+  gradient_checkpointing: false            # on for single decisions of at least gradient_checkpointing_min_tokens
+  gradient_checkpointing_min_tokens: 7000
+  shared_prefix_max_rows: 48
+  shared_prefix_min_tokens: 512
+  shared_prefix_max_tokens: 7000
+reward:
+  M0: 0.3080357142857143           # batch mass of |A| under the start policy; larger batches are scaled down to it
+loss:
+  kl_coef: 0.01                    # towards the start adapter, constant
+optim:
+  lr: 7.0e-05                      # constant after warmup_steps: no term depends on the number of updates
+  warmup_steps: 3
+  betas: [0.9, 0.999]
+  eps: 1.0e-10
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+train:
+  updates: 90
+  checkpoint_every: 10
+  trainer_device: 0
+  replica_device: 1                # second GPU for gradients; null = one GPU
+  replica:
+    gradient_checkpointing: true
+    shared_prefix_max_tokens: 7500
+    relative_cost: 1.1
+rollout:
+  episodes_per_condition: 8
+  workers: 32
+  episode_timeout: 3600
+  request_timeout: 300
+  max_group_attempts: 2
+  harness_argv: [--communication-mode, full, --map-renderer, raster, --map-dpi, '60']
+sampling:
+  temperature: 1.0
+  top_p: 1.0
+  top_k: -1
+  max_new_tokens: 256
+vllm:
+  cuda_device: 1
+  port: 18481
+  gpu_memory_utilization: 0.3
+  max_model_len: 16384
+  max_num_seqs: 64
+  max_images_per_prompt: 7
+  max_lora_rank: 16
+  max_loras: 2
+  seed: 0

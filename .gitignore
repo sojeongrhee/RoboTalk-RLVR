@@ -1,0 +1,10 @@
+/envs/
+/third_party/
+/datasets/
+/runs/
+/.cache/
+__pycache__/
+*.egg-info/
+*.log
+*.safetensors
+*.mp4

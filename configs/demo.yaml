@@ -1,0 +1,4 @@
+# Demo videos (scripts/50_make_demo.sh): 1920 x 1080, 30 frames per second.
+azimuth: null        # degrees; null = chosen for the episode (both robots and the objects visible, as near as possible)
+elevation: null      # degrees, negative = from above; set both or none
+font: null           # a TrueType file; null = the font that comes with Pillow

@@ -1,0 +1,495 @@
+{
+ "A": {
+  "robot_model": "PandaOmron",
+  "base_model": "OmronMobileBase",
+  "grippers": {
+   "right": "PandaGripper"
+  },
+  "chain": {
+   "approach_axis_in_site_frame": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "arm": "right",
+   "chain_link_length_sum_m": 1.0828,
+   "eef_site": "gripper0_right_grip_site",
+   "joint_limits": [
+    [
+     0.0,
+     0.34
+    ],
+    [
+     -2.8973,
+     2.8973
+    ],
+    [
+     -1.7628,
+     1.7628
+    ],
+    [
+     -2.8973,
+     2.8973
+    ],
+    [
+     -3.0718,
+     -0.0698
+    ],
+    [
+     -2.8973,
+     2.8973
+    ],
+    [
+     -0.0175,
+     3.7525
+    ],
+    [
+     -2.8973,
+     2.8973
+    ]
+   ],
+   "joints": [
+    "mobilebase0_joint_torso_height",
+    "robot0_joint1",
+    "robot0_joint2",
+    "robot0_joint3",
+    "robot0_joint4",
+    "robot0_joint5",
+    "robot0_joint6",
+    "robot0_joint7"
+   ],
+   "rest_q": [
+    0.0,
+    -0.0161,
+    -1.0345,
+    -0.024,
+    -2.2755,
+    0.0393,
+    1.5164,
+    0.6962
+   ],
+   "robot": "PandaOmron"
+  },
+  "chain_fingerprint": "a8e058b94ec414d5",
+  "reach_envelope": {
+   "rows": [
+    {
+     "r_m": 0.3,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       1.2,
+       1.9
+      ],
+      "oblique_45_from_base": [
+       0.6,
+       1.9
+      ],
+      "top_down": [
+       0.3,
+       1.8
+      ]
+     }
+    },
+    {
+     "r_m": 0.45,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.5,
+       1.9
+      ],
+      "oblique_45_from_base": [
+       0.4,
+       1.9
+      ],
+      "top_down": [
+       0.3,
+       1.7
+      ]
+     }
+    },
+    {
+     "r_m": 0.6,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.5,
+       1.9
+      ],
+      "oblique_45_from_base": [
+       0.5,
+       1.8
+      ],
+      "top_down": [
+       0.4,
+       1.6
+      ]
+     }
+    },
+    {
+     "r_m": 0.75,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.6,
+       1.9
+      ],
+      "oblique_45_from_base": [
+       0.6,
+       1.7
+      ],
+      "top_down": [
+       0.6,
+       1.4
+      ]
+     }
+    },
+    {
+     "r_m": 0.9,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.8,
+       1.6
+      ],
+      "oblique_45_from_base": [
+       0.8,
+       1.4
+      ],
+      "top_down": null
+     }
+    }
+   ],
+   "setup": "base fixed on empty floor; targets straight ahead at horizontal distance r from the base origin; z = height above floor; L1 checker incl. floor/self collision; 0.1 m grid"
+  }
+ },
+ "B": {
+  "robot_model": "GR1FloatingBody",
+  "base_model": "FloatingLeggedBase",
+  "grippers": {
+   "left": "FourierLeftHand",
+   "right": "FourierRightHand"
+  },
+  "chain": {
+   "approach_axis_in_site_frame": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "arm": "right",
+   "chain_link_length_sum_m": 0.959,
+   "eef_site": "gripper0_right_grip_site",
+   "joint_limits": [
+    [
+     -1.05,
+     1.05
+    ],
+    [
+     -0.52,
+     1.22
+    ],
+    [
+     -0.7,
+     0.7
+    ],
+    [
+     -3.0,
+     3.0
+    ],
+    [
+     -3.0,
+     0.0
+    ],
+    [
+     -3.0,
+     3.0
+    ],
+    [
+     -3.0,
+     0.0
+    ],
+    [
+     -3.0,
+     3.0
+    ],
+    [
+     -1.5,
+     1.5
+    ],
+    [
+     -1.5,
+     1.5
+    ]
+   ],
+   "joints": [
+    "robot0_torso_waist_yaw",
+    "robot0_torso_waist_pitch",
+    "robot0_torso_waist_roll",
+    "robot0_r_shoulder_pitch",
+    "robot0_r_shoulder_roll",
+    "robot0_r_shoulder_yaw",
+    "robot0_r_elbow_pitch",
+    "robot0_r_wrist_yaw",
+    "robot0_r_wrist_roll",
+    "robot0_r_wrist_pitch"
+   ],
+   "posture": {
+    "robot0_head_pitch": 0.0,
+    "robot0_head_roll": 0.0,
+    "robot0_head_yaw": 0.0,
+    "robot0_l_elbow_pitch": -1.57,
+    "robot0_l_shoulder_pitch": 0.0,
+    "robot0_l_shoulder_roll": 0.1,
+    "robot0_l_shoulder_yaw": 0.0,
+    "robot0_l_wrist_pitch": 0.0,
+    "robot0_l_wrist_roll": 0.0,
+    "robot0_l_wrist_yaw": 0.0
+   },
+   "rest_q": [
+    0.0,
+    0.0,
+    0.0,
+    -0.9583,
+    -0.2055,
+    0.8721,
+    -1.6012,
+    0.9084,
+    0.1554,
+    -0.0
+   ],
+   "robot": "GR1FloatingBody"
+  },
+  "chain_fingerprint": "ee06f699ae2c2aa3",
+  "reach_envelope": {
+   "rows": [
+    {
+     "r_m": 0.3,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.6,
+       1.8
+      ],
+      "oblique_45_from_base": [
+       0.6,
+       1.8
+      ],
+      "top_down": [
+       0.6,
+       1.8
+      ]
+     }
+    },
+    {
+     "r_m": 0.45,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.7,
+       1.8
+      ],
+      "oblique_45_from_base": [
+       0.7,
+       1.8
+      ],
+      "top_down": [
+       0.7,
+       1.8
+      ]
+     }
+    },
+    {
+     "r_m": 0.6,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.7,
+       1.6
+      ],
+      "oblique_45_from_base": [
+       0.7,
+       1.6
+      ],
+      "top_down": [
+       0.7,
+       1.6
+      ]
+     }
+    },
+    {
+     "r_m": 0.75,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.9,
+       1.5
+      ],
+      "oblique_45_from_base": [
+       0.9,
+       1.5
+      ],
+      "top_down": [
+       0.9,
+       1.5
+      ]
+     }
+    },
+    {
+     "r_m": 0.9,
+     "reachable_z_m": {
+      "horizontal_from_base": null,
+      "oblique_45_from_base": null,
+      "top_down": null
+     }
+    }
+   ],
+   "setup": "base fixed on empty floor; targets straight ahead at horizontal distance r from the base origin; z = height above floor; L1 checker incl. floor/self collision; 0.1 m grid"
+  }
+ },
+ "C": {
+  "robot_model": "UR5eOmron",
+  "base_model": "OmronMobileBase",
+  "grippers": {
+   "right": "Robotiq85Gripper"
+  },
+  "chain": {
+   "approach_axis_in_site_frame": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "arm": "right",
+   "chain_link_length_sum_m": 1.4447,
+   "eef_site": "gripper0_right_grip_site",
+   "joint_limits": [
+    [
+     0.0,
+     0.34
+    ],
+    [
+     -6.2832,
+     6.2832
+    ],
+    [
+     -6.2832,
+     6.2832
+    ],
+    [
+     -3.1416,
+     3.1416
+    ],
+    [
+     -6.2832,
+     6.2832
+    ],
+    [
+     -6.2832,
+     6.2832
+    ],
+    [
+     -6.2832,
+     6.2832
+    ]
+   ],
+   "joints": [
+    "mobilebase0_joint_torso_height",
+    "robot0_shoulder_pan_joint",
+    "robot0_shoulder_lift_joint",
+    "robot0_elbow_joint",
+    "robot0_wrist_1_joint",
+    "robot0_wrist_2_joint",
+    "robot0_wrist_3_joint"
+   ],
+   "rest_q": [
+    0.34,
+    -0.9227,
+    -2.5842,
+    2.3814,
+    -1.4964,
+    -1.3195,
+    -1.991
+   ],
+   "robot": "UR5eOmron"
+  },
+  "chain_fingerprint": "47e81b7649292a7a",
+  "reach_envelope": {
+   "rows": [
+    {
+     "r_m": 0.3,
+     "reachable_z_m": {
+      "horizontal_from_base": null,
+      "oblique_45_from_base": [
+       0.8,
+       1.8
+      ],
+      "top_down": [
+       0.0,
+       1.7
+      ]
+     }
+    },
+    {
+     "r_m": 0.45,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.4,
+       1.9
+      ],
+      "oblique_45_from_base": [
+       0.1,
+       1.8
+      ],
+      "top_down": [
+       0.0,
+       1.6
+      ]
+     }
+    },
+    {
+     "r_m": 0.6,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.1,
+       1.9
+      ],
+      "oblique_45_from_base": [
+       0.0,
+       1.8
+      ],
+      "top_down": [
+       0.0,
+       1.6
+      ]
+     }
+    },
+    {
+     "r_m": 0.75,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.3,
+       1.9
+      ],
+      "oblique_45_from_base": [
+       0.1,
+       1.7
+      ],
+      "top_down": [
+       0.2,
+       1.4
+      ]
+     }
+    },
+    {
+     "r_m": 0.9,
+     "reachable_z_m": {
+      "horizontal_from_base": [
+       0.3,
+       1.7
+      ],
+      "oblique_45_from_base": [
+       0.3,
+       1.6
+      ],
+      "top_down": [
+       0.5,
+       1.1
+      ]
+     }
+    }
+   ],
+   "setup": "base fixed on empty floor; targets straight ahead at horizontal distance r from the base origin; z = height above floor; L1 checker incl. floor/self collision; 0.1 m grid"
+  }
+ }
+}

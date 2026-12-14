@@ -1,0 +1,25 @@
+{
+ "rules": "l1-reach-v5",
+ "rules_hash": "e2d3e6b7abf19420",
+ "sets": {
+  "AA": "5a3618939095b3cf0e74421d3fad2fd4449bbe9de5d7ff330babbd9351d3f0f5",
+  "AB": "185c80a271fee33a6c1c7d11e7b015c902983521fbb53de65c5db971e7cf82a2",
+  "AC": "11785d76830196e90ed4395897365e54b2bff8df32149e6bd0daba558faa8287"
+ },
+ "card_text_sha256": "985f78be43fe374a49070b214eb952d62026d6e62eb0c0fdf8ecf56fc50e4ecb",
+ "code_sha256": {
+  "l1/rules.py": "254b583b698a83589fce3a13ca645a7f03ff4aba4916990365bb45b97ebb76b7",
+  "l1/kinematics.py": "75f3116cef3d21b16763c25d0c535eb70c4f4211375c69b4e068df368c330528",
+  "l1/skills.py": "0abd9119d31cc7fe503095347632a885ef984488503053b123ff837ba1885d7e",
+  "l1/robots.py": "667255e904e6666f0a98aeeeee6cf307789919ed57450a310d273c69401daa83",
+  "l1/robot_facts.json": "fb6a782879c7cda72572ea21dfb061ce00e23441962aea755622a3c8b0c68688",
+  "compat/robots.py": "92e462e1c783806af208971f69c9fed6ede22072496269bfed55475785876151",
+  "compat/robot_models.py": "ffab517968656838118c96e57854e15e0f9994d986c760b6b7cd519156760c7a"
+ },
+ "robotalk_files_sha256": {
+  "robotalk/evaluation/live_sim_eval.py": "be4482d9976da905af235b7d1f51a4f8df9c76b4b53d592c74f6b67962e67d36",
+  "robocasa/utils/sim_tool_executor.py": "cd304d44c673d756f68a4e75ecf31d3dc94b988375937af9976c26f5f20bf8da",
+  "robocasa/utils/trajectory_runner.py": "68212a7d5f9f7a124849a7c1f7de98e142e80c89fd1da875657708e15d6e6bf8",
+  "configs/experiments.yaml": "3ff58ac2db84a1e78f02bd518f97901bf5bcb05b84f8d29e2ea6711533f8f7f7"
+ }
+}

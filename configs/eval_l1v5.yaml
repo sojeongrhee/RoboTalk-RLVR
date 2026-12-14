@@ -1,0 +1,11 @@
+# L1-v5: as L0, plus the reach check on every pick and place (robotalk_rlvr/l1). Runs only when l1/freeze.json matches.
+level: L1
+workers: 12                 # simulator processes
+kv_cache_gib: 5
+port: 18660
+episode_timeout: 3600
+attempts: 2                 # an episode that fails outside the policy is run once more
+base: Qwen/Qwen3-VL-8B-Instruct
+base_revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+harness_argv: [--communication-mode, full, --success-criterion, fsm, --uniform-durations, --map-renderer, raster, --map-dpi, '60',
+               --gl-backend, egl, --no-record-firsts]
