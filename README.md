@@ -1,3 +1,5 @@
+
+https://github.com/user-attachments/assets/a0ab5feb-9770-44aa-887d-4a51892a07f8
 # RoboTalk-RLVR: reinforcement learning with verifiable rewards for two communicating robots
 
 [한국어](README.ko.md)
@@ -23,14 +25,27 @@ https://github.com/user-attachments/assets/948c01c4-43c5-4c43-8156-1bdd823c0258
 
 rl, L0, teams AA, AB and AC on the same scene (cluster_items_for_clearing): all three reach the goal without a refused call.
 
-**Clip 2: the same scene with SFT-150 and rl**
+**Clip 2: homogeneous (AA), heterogeneous team (AB, AC) with rl**
+
+
+https://github.com/user-attachments/assets/c69b1143-75d8-4c1e-b6cb-a5aca13e9479
+
+
+
+https://github.com/user-attachments/assets/43b1abba-9d16-4403-b954-15001ae00875
+
+
+https://github.com/user-attachments/assets/57171c52-2e86-40d1-bbcf-af2bffd743ec
+
+
+**Clip 3: the same scene with SFT-150 and rl**
 
 <!-- DEMO CLIP 2: SFT-150 vs rl, L1-v5 AB (readme_L1-v5_SFT-150_vs_rl.mp4) -->
 https://github.com/user-attachments/assets/5b11b982-88df-43b6-ab82-43bb7d56c2fb
 
 SFT-150, then rl, L1-v5, team AB (meat_skewer_assembly): SFT-150 fails after GR1's out-of-reach picks are refused, rl succeeds strictly; an episode where only rl succeeds; selected example, not representative of average performance.
 
-**Clip 3: rl after a refused pick**
+**Clip 4: rl after a refused pick**
 
 <!-- DEMO CLIP 3: rl, L1-v5 AB (readme_rl_L1-v5_recovery.mp4) -->
 https://github.com/user-attachments/assets/a88cb2f5-afdb-4df9-a495-f7ef40f9ed5a
