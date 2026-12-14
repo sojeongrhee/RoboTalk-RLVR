@@ -1,5 +1,3 @@
-
-https://github.com/user-attachments/assets/a0ab5feb-9770-44aa-887d-4a51892a07f8
 # RoboTalk-RLVR: reinforcement learning with verifiable rewards for two communicating robots
 
 [한국어](README.ko.md)
