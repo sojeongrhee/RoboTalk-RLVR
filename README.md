@@ -21,25 +21,19 @@ data selection, SFT, RL, two evaluations (L0, and L1-v5 with a reach check for e
 https://github.com/user-attachments/assets/948c01c4-43c5-4c43-8156-1bdd823c0258
 
 
-
-https://github.com/user-attachments/assets/5b11b982-88df-43b6-ab82-43bb7d56c2fb
-
-
-
-https://github.com/user-attachments/assets/a88cb2f5-afdb-4df9-a495-f7ef40f9ed5a
-
-
 rl, L0, teams AA, AB and AC on the same scene (cluster_items_for_clearing): all three reach the goal without a refused call.
 
 **Clip 2: the same scene with SFT-150 and rl**
 
 <!-- DEMO CLIP 2: SFT-150 vs rl, L1-v5 AB (readme_L1-v5_SFT-150_vs_rl.mp4) -->
+https://github.com/user-attachments/assets/5b11b982-88df-43b6-ab82-43bb7d56c2fb
 
 SFT-150, then rl, L1-v5, team AB (meat_skewer_assembly): SFT-150 fails after GR1's out-of-reach picks are refused, rl succeeds strictly; an episode where only rl succeeds; selected example, not representative of average performance.
 
 **Clip 3: rl after a refused pick**
 
 <!-- DEMO CLIP 3: rl, L1-v5 AB (readme_rl_L1-v5_recovery.mp4) -->
+https://github.com/user-attachments/assets/a88cb2f5-afdb-4df9-a495-f7ef40f9ed5a
 
 rl, L1-v5, team AB (cluster_items_for_clearing): the Panda's pick is refused by the reach check, GR1 moves the object instead; goal reached, not strict (one refused call).
 
