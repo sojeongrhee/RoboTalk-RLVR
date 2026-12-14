@@ -12,103 +12,29 @@ data selection, SFT, RL, two evaluations (L0, and L1-v5 with a reach check for e
 
 ## Demos
 
-<!-- DEMO CLIP 1: team composition L0 -->
+**Clip 1: one scene, three teams**
 
-One L0 scene (garnishing a cake), solved by SFT-150 with three teams: two Pandas, Panda + GR1, Panda + UR5e. All three succeed without a refused call.
+<!-- DEMO CLIP 1: rl, L0, AA / AB / AC (readme_rl_team_composition_L0.mp4) -->
 
-<!-- DEMO CLIP 2: L1-v5 SFT-150 vs rl -->
+rl, L0, teams AA, AB and AC on the same scene (cluster_items_for_clearing): all three reach the goal without a refused call.
 
-One L1-v5 scene (two skewers go to the oven tray) with a Panda + GR1 team. With SFT-150, GR1 is to take a skewer its arm cannot reach; the pick is refused and both robots end up
-waiting for each other. With rl, the Panda moves both skewers and no call is refused.
+**Clip 2: the same scene with SFT-150 and rl**
 
-All videos are attached to [Release v1.0](https://github.com/sojeongrhee/RoboTalk-RLVR/releases/tag/v1.0): `public_demos.zip` (30 videos) and `public_demos_rl.zip` (41 videos). They replay the recorded actions
-of evaluation episodes in the simulator, without the model. They are chosen examples and do not show success rates. The captions are in Korean, the robots' messages in English.
+<!-- DEMO CLIP 2: SFT-150 vs rl, L1-v5 AB (readme_L1-v5_SFT-150_vs_rl.mp4) -->
 
-<details>
-<summary>List of videos</summary>
+SFT-150, then rl, L1-v5, team AB (meat_skewer_assembly): SFT-150 fails after GR1's out-of-reach picks are refused, rl succeeds strictly; an episode where only rl succeeds; selected example, not representative of average performance.
 
-`public_demos.zip`
+**Clip 3: rl after a refused pick**
 
-| File | Model | Team | Result |
-|---|---|---|---|
-| `reach_check_L1-v5_Panda_vs_GR1.mp4` | none (check only) | L1-v5, Panda and GR1 | no episode verdict |
-| `team_composition_L0.mp4` | official SFT-150 | L0 AA, AB, AC | all three: goal yes, strict yes, 0 rejected |
-| `official_SFT-150/L0_AA_budget_distribute_chicken_s033.mp4` | official SFT-150 | L0 AA | goal no, strict no, 1 rejected |
-| `official_SFT-150/L0_AA_deadlock_serve_meal_juice_s039.mp4` | official SFT-150 | L0 AA | goal no, strict no, 0 rejected |
-| `official_SFT-150/L0_AA_recover_hot_dog_setup_s005.mp4` | official SFT-150 | L0 AA | goal yes, strict no, 1 rejected |
-| `official_SFT-150/L0_AA_success_beverage_organization_s011.mp4` | official SFT-150 | L0 AA | goal yes, strict yes, 0 rejected |
-| `official_SFT-150/L0_AA_success_garnish_cake_s004.mp4` | official SFT-150 | L0 AA | goal yes, strict yes, 0 rejected |
-| `official_SFT-150/L0_AB_budget_arrange_bread_bowl_s100.mp4` | official SFT-150 | L0 AB | goal no, strict no, 5 rejected |
-| `official_SFT-150/L0_AB_deadlock_cluster_items_for_clearing_s004.mp4` | official SFT-150 | L0 AB | goal no, strict no, 0 rejected |
-| `official_SFT-150/L0_AB_recover_hot_dog_setup_s010.mp4` | official SFT-150 | L0 AB | goal yes, strict no, 1 rejected |
-| `official_SFT-150/L0_AB_recover_prepare_sandwich_station_s016.mp4` | official SFT-150 | L0 AB | goal yes, strict no, 1 rejected |
-| `official_SFT-150/L0_AB_success_arrange_bread_bowl_s120.mp4` | official SFT-150 | L0 AB | goal yes, strict yes, 0 rejected |
-| `official_SFT-150/L0_AB_success_meat_skewer_assembly_s012.mp4` | official SFT-150 | L0 AB | goal yes, strict yes, 0 rejected |
-| `official_SFT-150/L0_AB_success_prepare_cheese_station_s035.mp4` | official SFT-150 | L0 AB | goal yes, strict yes, 0 rejected |
-| `official_SFT-150/L0_AC_deadlock_serve_meal_juice_s078.mp4` | official SFT-150 | L0 AC | goal no, strict no, 0 rejected |
-| `official_SFT-150/L0_AC_success_prepare_sandwich_station_s096.mp4` | official SFT-150 | L0 AC | goal yes, strict yes, 0 rejected |
-| `sft15/L0_AA_budget_cluster_items_for_clearing_s022.mp4` | sft15 | L0 AA | goal no, strict no, 1 rejected |
-| `sft15/L0_AA_deadlock_serve_meal_juice_s039.mp4` | sft15 | L0 AA | goal no, strict no, 0 rejected |
-| `sft15/L0_AA_recover_hot_dog_setup_s085.mp4` | sft15 | L0 AA | goal yes, strict no, 1 rejected |
-| `sft15/L0_AA_success_beverage_organization_s011.mp4` | sft15 | L0 AA | goal yes, strict yes, 0 rejected |
-| `sft15/L0_AA_success_garnish_cake_s004.mp4` | sft15 | L0 AA | goal yes, strict yes, 0 rejected |
-| `sft15/L0_AB_budget_arrange_bread_bowl_s021.mp4` | sft15 | L0 AB | goal no, strict no, 1 rejected |
-| `sft15/L0_AB_deadlock_arrange_bread_bowl_s120.mp4` | sft15 | L0 AB | goal no, strict no, 1 rejected |
-| `sft15/L0_AB_deadlock_cluster_items_for_clearing_s064.mp4` | sft15 | L0 AB | goal no, strict no, 2 rejected |
-| `sft15/L0_AB_deadlock_prepare_sandwich_station_s016.mp4` | sft15 | L0 AB | goal no, strict no, 2 rejected |
-| `sft15/L0_AB_recover_distribute_chicken_s066.mp4` | sft15 | L0 AB | goal yes, strict no, 1 rejected |
-| `sft15/L0_AB_success_meat_skewer_assembly_s012.mp4` | sft15 | L0 AB | goal yes, strict yes, 0 rejected |
-| `sft15/L0_AB_success_prepare_cheese_station_s074.mp4` | sft15 | L0 AB | goal yes, strict yes, 0 rejected |
-| `sft15/L0_AC_deadlock_serve_meal_juice_s078.mp4` | sft15 | L0 AC | goal no, strict no, 0 rejected |
-| `sft15/L0_AC_success_prepare_sandwich_station_s156.mp4` | sft15 | L0 AC | goal yes, strict yes, 0 rejected |
+<!-- DEMO CLIP 3: rl, L1-v5 AB (readme_rl_L1-v5_recovery.mp4) -->
 
-`public_demos_rl.zip`
+rl, L1-v5, team AB (cluster_items_for_clearing): the Panda's pick is refused by the reach check, GR1 moves the object instead; goal reached, not strict (one refused call).
 
-| File | Model | Team | Result |
-|---|---|---|---|
-| `rl/L0_AA_budget_garnish_cake_s004.mp4` | rl | L0 AA | goal no, strict no, 2 rejected |
-| `rl/L0_AA_deadlock_serve_meal_juice_s019.mp4` | rl | L0 AA | goal no, strict no, 0 rejected |
-| `rl/L0_AA_recover_hot_dog_setup_s005.mp4` | rl | L0 AA | goal yes, strict no, 1 rejected |
-| `rl/L0_AA_success_beverage_organization_s041.mp4` | rl | L0 AA | goal yes, strict yes, 0 rejected |
-| `rl/L0_AA_success_cluster_items_for_clearing_s012.mp4` | rl | L0 AA | goal yes, strict yes, 0 rejected |
-| `rl/L0_AB_budget_garnish_cake_s008.mp4` | rl | L0 AB | goal no, strict no, 2 rejected |
-| `rl/L0_AB_deadlock_serve_meal_juice_s038.mp4` | rl | L0 AB | goal no, strict no, 0 rejected |
-| `rl/L0_AB_recover_prepare_cheese_station_s014.mp4` | rl | L0 AB | goal yes, strict no, 1 rejected |
-| `rl/L0_AB_success_arrange_bread_bowl_s120.mp4` | rl | L0 AB | goal yes, strict yes, 0 rejected |
-| `rl/L0_AB_success_distribute_chicken_s006.mp4` | rl | L0 AB | goal yes, strict yes, 0 rejected |
-| `rl/L0_AB_success_meat_skewer_assembly_s132.mp4` | rl | L0 AB | goal yes, strict yes, 0 rejected |
-| `rl/L0_AB_success_prepare_sandwich_station_s016.mp4` | rl | L0 AB | goal yes, strict yes, 0 rejected |
-| `rl/L0_AC_deadlock_hot_dog_setup_s110.mp4` | rl | L0 AC | goal no, strict no, 0 rejected |
-| `rl/L0_AC_success_prepare_sandwich_station_s116.mp4` | rl | L0 AC | goal yes, strict yes, 0 rejected |
-| `rl/L1-v5_AA_budget_garnish_cake_s004.mp4` | rl | L1-v5 AA | goal no, strict no, 2 rejected |
-| `rl/L1-v5_AA_deadlock_serve_meal_juice_s019.mp4` | rl | L1-v5 AA | goal no, strict no, 0 rejected |
-| `rl/L1-v5_AA_reach-fail_cluster_items_for_clearing_s082.mp4` | rl | L1-v5 AA | goal no, strict no, 2 rejected |
-| `rl/L1-v5_AA_reach-recover_hot_dog_setup_s025.mp4` | rl | L1-v5 AA | goal yes, strict no, 1 rejected |
-| `rl/L1-v5_AA_recover_prepare_cheese_station_s097.mp4` | rl | L1-v5 AA | goal yes, strict no, 1 rejected |
-| `rl/L1-v5_AA_success_arrange_bread_bowl_s080.mp4` | rl | L1-v5 AA | goal yes, strict yes, 0 rejected |
-| `rl/L1-v5_AA_success_beverage_organization_s041.mp4` | rl | L1-v5 AA | goal yes, strict yes, 0 rejected |
-| `rl/L1-v5_AB_budget_garnish_cake_s008.mp4` | rl | L1-v5 AB | goal no, strict no, 2 rejected |
-| `rl/L1-v5_AB_deadlock_serve_meal_juice_s038.mp4` | rl | L1-v5 AB | goal no, strict no, 0 rejected |
-| `rl/L1-v5_AB_reach-fail_arrange_bread_bowl_s061.mp4` | rl | L1-v5 AB | goal no, strict no, 2 rejected |
-| `rl/L1-v5_AB_reach-fail_meat_skewer_assembly_s053.mp4` | rl | L1-v5 AB | goal no, strict no, 1 rejected |
-| `rl/L1-v5_AB_reach-recover_cluster_items_for_clearing_s105.mp4` | rl | L1-v5 AB | goal yes, strict no, 2 rejected |
-| `rl/L1-v5_AB_recover_hot_dog_setup_s010.mp4` | rl | L1-v5 AB | goal yes, strict no, 1 rejected |
-| `rl/L1-v5_AB_success_distribute_chicken_s026.mp4` | rl | L1-v5 AB | goal yes, strict yes, 0 rejected |
-| `rl/L1-v5_AB_success_distribute_chicken_s046.mp4` | rl | L1-v5 AB | goal yes, strict yes, 0 rejected |
-| `rl/L1-v5_AB_success_meat_skewer_assembly_s012.mp4` | rl | L1-v5 AB | goal yes, strict yes, 0 rejected |
-| `rl/L1-v5_AB_success_prepare_cheese_station_s075.mp4` | rl | L1-v5 AB | goal yes, strict yes, 0 rejected |
-| `rl/L1-v5_AC_reach-fail_beverage_organization_s042.mp4` | rl | L1-v5 AC | goal no, strict no, 3 rejected |
-| `rl/L1-v5_AC_success_prepare_sandwich_station_s116.mp4` | rl | L1-v5 AC | goal yes, strict yes, 0 rejected |
-| `official_SFT-150_vs_rl/L0_AA_cluster_items_for_clearing_s062.mp4` | official SFT-150, then rl | L0 AA | SFT-150: goal no, strict no, 0 rejected; rl: goal yes, strict yes, 0 rejected |
-| `official_SFT-150_vs_rl/L0_AB_arrange_bread_bowl_s040.mp4` | official SFT-150, then rl | L0 AB | SFT-150: goal no, strict no, 0 rejected; rl: goal yes, strict yes, 0 rejected |
-| `official_SFT-150_vs_rl/L0_AB_distribute_chicken_s067.mp4` | official SFT-150, then rl | L0 AB | SFT-150: goal no, strict no, 1 rejected; rl: goal yes, strict yes, 0 rejected |
-| `official_SFT-150_vs_rl/L1-v5_AA_garnish_cake_s044.mp4` | official SFT-150, then rl | L1-v5 AA | SFT-150: goal no, strict no, 1 rejected; rl: goal yes, strict yes, 0 rejected |
-| `official_SFT-150_vs_rl/L1-v5_AB_cluster_items_for_clearing_s085.mp4` | official SFT-150, then rl | L1-v5 AB | SFT-150: goal no, strict no, 0 rejected; rl: goal yes, strict yes, 0 rejected |
-| `official_SFT-150_vs_rl/L1-v5_AB_meat_skewer_assembly_s012.mp4` | official SFT-150, then rl | L1-v5 AB | SFT-150: goal no, strict no, 3 rejected; rl: goal yes, strict yes, 0 rejected |
-| `official_SFT-150_vs_rl/L1-v5_AB_prepare_sandwich_station_s176.mp4` | official SFT-150, then rl | L1-v5 AB | SFT-150: goal no, strict no, 1 rejected; rl: goal yes, strict yes, 0 rejected |
-| `official_SFT-150_vs_rl/L1-v5_AC_prepare_cheese_station_s074.mp4` | official SFT-150, then rl | L1-v5 AC | SFT-150: goal no, strict no, 2 rejected; rl: goal yes, strict yes, 0 rejected |
+More demos: [GitHub Release v1.0](https://github.com/sojeongrhee/RoboTalk-RLVR/releases/tag/v1.0)
+- `demos_rl.zip`: rl videos and rl vs SFT-150 comparison videos
+- `demos_baselines.zip`: SFT-150 and sft15 videos
 
-</details>
+The videos replay the recorded actions of evaluation episodes in the simulator, without the model.
 
 ## Results
 
@@ -140,6 +66,43 @@ AC scene are averaged first):
 | L1-v5 AA | +18.0 [+7.0, +29.0] | +2.0 [−9.0, +13.0] |
 | L1-v5 AB | +23.3 [+15.0, +31.8] | +10.3 [+2.5, +18.3] |
 | L1-v5 AC | +21.5 [+11.0, +32.0] | +2.0 [−8.0, +12.0] |
+
+### Same-episode comparison (rl vs SFT-150, strict)
+
+Episodes are paired by scene and, for AB and AC, by coordinator. McNemar p: exact two-sided test on the episodes that only one model solves strictly.
+
+| Setting | Both succeed | Only rl | Only SFT-150 | Both fail | McNemar p |
+|---|---|---|---|---|---|
+| L0 AA | 50 | 18 | 12 | 20 | 0.36 |
+| L0 AB | 100 | 31 | 24 | 45 | 0.42 |
+| L0 AC | 97 | 37 | 27 | 39 | 0.26 |
+| L1-v5 AA | 29 | 18 | 16 | 37 | 0.86 |
+| L1-v5 AB | 45 | 34 | 17 | 104 | 0.024 |
+| L1-v5 AC | 73 | 35 | 31 | 61 | 0.71 |
+
+This table uses the first evaluation of each model, so it can differ slightly from the main table, which averages repeated evaluations.
+
+On L1-v5 AB, 34 episodes are solved strictly only by rl and 17 only by SFT-150.
+
+<details>
+<summary>Per-task breakdown (L1-v5 AB)</summary>
+
+20 episodes per task (10 scenes, two coordinators), strict successes in the same first evaluations.
+
+| Task | rl | SFT-150 | Only rl | Only SFT-150 |
+|---|---|---|---|---|
+| arrange_bread_bowl | 1 | 0 | 1 | 0 |
+| beverage_organization | 14 | 11 | 3 | 0 |
+| cluster_items_for_clearing | 4 | 0 | 4 | 0 |
+| distribute_chicken | 19 | 14 | 5 | 0 |
+| garnish_cake | 0 | 2 | 0 | 2 |
+| hot_dog_setup | 7 | 9 | 3 | 5 |
+| meat_skewer_assembly | 10 | 6 | 5 | 1 |
+| prepare_cheese_station | 9 | 12 | 4 | 7 |
+| prepare_sandwich_station | 15 | 8 | 9 | 2 |
+| serve_meal_juice | 0 | 0 | 0 | 0 |
+
+</details>
 
 All of these numbers were measured with `ptxas` 13.1, see [Reproducing the numbers](#reproducing-the-numbers).
 

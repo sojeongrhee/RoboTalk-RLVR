@@ -136,6 +136,23 @@ AC scene are averaged first):
   [RoboTalk-Qwen3-VL-8B-Instruct-150traj](https://huggingface.co/DorianAtSchool/RoboTalk-Qwen3-VL-8B-Instruct-150traj). They are not part of this repository.
 - **Choice of the checkpoint.** Update 90 was chosen by its scores on the same held-out scenes, so the scores of `rl` may be somewhat too high.
 
+### Same-episode comparison (rl vs SFT-150, strict)
+
+Episodes are paired by scene and, for AB and AC, by coordinator. McNemar p: exact two-sided test on the episodes that only one model solves strictly.
+
+| Setting | Both succeed | Only rl | Only SFT-150 | Both fail | McNemar p |
+|---|---|---|---|---|---|
+| L0 AA | 50 | 18 | 12 | 20 | 0.36 |
+| L0 AB | 100 | 31 | 24 | 45 | 0.42 |
+| L0 AC | 97 | 37 | 27 | 39 | 0.26 |
+| L1-v5 AA | 29 | 18 | 16 | 37 | 0.86 |
+| L1-v5 AB | 45 | 34 | 17 | 104 | 0.024 |
+| L1-v5 AC | 73 | 35 | 31 | 61 | 0.71 |
+
+This table uses the first evaluation of each model, so it can differ slightly from the main table, which averages repeated evaluations.
+
+On L1-v5 AB, 34 episodes are solved strictly only by rl and 17 only by SFT-150.
+
 ## Evaluation environment
 
 The inference server compiles GPU kernels with Triton, which calls NVIDIA's assembler `ptxas`. The results were produced with the `ptxas` of CUDA 13.1 (13.1.115),
